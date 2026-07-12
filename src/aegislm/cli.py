@@ -1,10 +1,10 @@
-"""Command-line interface for PromptShield."""
+"""Command-line interface for AegisLM."""
 
 from typing import Annotated
 
 import typer
 
-from promptshield import __version__
+from aegislm import __version__
 
 app = typer.Typer(
     add_completion=False,
@@ -26,14 +26,14 @@ def main(
         typer.Option(
             "--version",
             callback=_version_callback,
-            help="Show the PromptShield version and exit.",
+            help="Show the AegisLM version and exit.",
         ),
     ] = None,
 ) -> None:
-    """Run PromptShield commands."""
+    """Run AegisLM commands."""
 
 
 @app.command()
 def version() -> None:
-    """Show the PromptShield version."""
+    """Show the AegisLM version."""
     typer.echo(__version__)

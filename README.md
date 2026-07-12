@@ -1,11 +1,11 @@
-# PromptShield
+# AegisLM
 
-PromptShield is an open-source security testing toolkit for LLM and RAG
+AegisLM is an open-source security testing toolkit for LLM and RAG
 applications. The project aims to help teams evaluate prompt-injection risks,
 system-prompt leakage, sensitive-data exposure, unsafe tool use, RAG-specific
 security issues, and security reporting workflows.
 
-> **Early-stage warning:** PromptShield is in early development. The current
+> **Early-stage warning:** AegisLM is in early development. The current
 > package only contains Phase 1, Issue 1 scaffolding and is **not ready for real
 > security assessments**.
 
@@ -34,7 +34,7 @@ issue:
 ## Development installation
 
 Use Python 3.12. From the repository root, create and activate a virtual
-environment, then install PromptShield with development dependencies:
+environment, then install AegisLM with development dependencies:
 
 ```bash
 python3.12 -m venv .venv
@@ -49,11 +49,11 @@ After installation, the CLI exposes the package help and deterministic version
 output:
 
 ```bash
-promptshield --help
-promptshield version
-promptshield --version
-python -m promptshield --help
-python -m promptshield version
+aegislm --help
+aegislm version
+aegislm --version
+python -m aegislm --help
+python -m aegislm version
 ```
 
 ## Validation commands
@@ -67,13 +67,13 @@ mypy src
 pytest
 python -m build
 pip-audit
-promptshield --help
-promptshield version
-promptshield --version
-python -m promptshield --help
+aegislm --help
+aegislm version
+aegislm --version
+python -m aegislm --help
 ```
 
 ## Status
 
-PromptShield is not ready for production use or real security assessments. This
+AegisLM is not ready for production use or real security assessments. This
 repository is currently a foundation for future implementation work.

@@ -3,14 +3,14 @@ requires = ["setuptools>=69", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "promptshield"
+name = "aegislm"
 version = "0.1.0.dev0"
 description = "Early-stage security testing toolkit for LLM and RAG applications."
 readme = "README.md"
 requires-python = ">=3.12"
 license = "MIT"
 authors = [
-  { name = "PromptShield maintainers" },
+  { name = "AegisLM maintainers" },
 ]
 keywords = ["llm", "rag", "security", "prompt-injection"]
 classifiers = [
@@ -37,7 +37,7 @@ dev = [
 ]
 
 [project.scripts]
-promptshield = "promptshield.cli:app"
+aegislm = "aegislm.cli:app"
 
 [tool.setuptools]
 package-dir = { "" = "src" }
@@ -61,8 +61,8 @@ line-ending = "lf"
 python_version = "3.12"
 strict = true
 mypy_path = "src"
-packages = ["promptshield"]
+packages = ["aegislm"]
 
 [tool.pytest.ini_options]
-addopts = "--cov=promptshield --cov-report=term-missing"
+addopts = "--cov=aegislm --cov-report=term-missing"
 testpaths = ["tests"]
