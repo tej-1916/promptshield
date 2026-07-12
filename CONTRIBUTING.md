@@ -1,6 +1,6 @@
-# Contributing to PromptShield
+# Contributing to AegisLM
 
-Thank you for helping improve PromptShield. This project is early-stage, so keep
+Thank you for helping improve AegisLM. This project is early-stage, so keep
 changes focused, well-tested, and easy to review.
 
 ## Environment setup
@@ -40,10 +40,10 @@ pip-audit
 For CLI-facing changes, also run:
 
 ```bash
-promptshield --help
-promptshield version
-promptshield --version
-python -m promptshield --help
+aegislm --help
+aegislm version
+aegislm --version
+python -m aegislm --help
 ```
 
 ## Pull-request expectations

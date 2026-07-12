@@ -2,8 +2,8 @@
 
 from typer.testing import CliRunner
 
-from promptshield import __version__
-from promptshield.cli import app
+from aegislm import __version__
+from aegislm.cli import app
 
 runner = CliRunner()
 
@@ -13,7 +13,7 @@ def test_help_succeeds() -> None:
     result = runner.invoke(app, ["--help"])
 
     assert result.exit_code == 0
-    assert "PromptShield" in result.output
+    assert "AegisLM" in result.output
     assert "version" in result.output
 
 
@@ -44,6 +44,6 @@ def test_invalid_command_fails_cleanly() -> None:
 
 def test_module_entry_point_imports_app() -> None:
     """The Python module entry point exposes the Typer application."""
-    from promptshield.__main__ import app as module_app
+    from aegislm.__main__ import app as module_app
 
     assert module_app is app
